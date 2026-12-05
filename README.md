@@ -1,6 +1,6 @@
 # Hi 👋, I'm Kazim Nihat Tekiner
 
-## Software Quality Assurance Engineer @ FMSS Bilişim
+## Software Quality Assurance Engineer
 
 Web · Mobile (iOS, Android, Huawei) · API Test Automation — Istanbul, Türkiye
 
