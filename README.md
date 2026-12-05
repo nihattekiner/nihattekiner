@@ -29,17 +29,17 @@ Web · Mobile (iOS, Android, Huawei) · API Test Automation — Istanbul, Türki
 
 Java, Selenium, Cucumber ve RestAssured ile uçtan uca hibrit otomasyon framework'leri kuran, 4+ yıllık deneyime sahip bir Yazılım QA Mühendisiyim.
 
-- 🔭 Şu anda **FMSS Bilişim**'de, rol tabanlı erişim kontrolüne (RBAC) sahip kapsamlı bir EdTech platformunun Web, Mobil (iOS, Android, Huawei) ve API testlerini yürütüyorum. Kubernetes pod loglarıyla kök neden analizi yapıyor, Staging → Pre-Prod → Prod ortamlarında regresyon ve sanity stratejisini yönetiyorum.
+- 🔭 Rol tabanlı erişim kontrolüne (RBAC) sahip kapsamlı bir EdTech platformunun Web, Mobil (iOS, Android, Huawei) ve API testlerini yürütüyorum. Kubernetes pod loglarıyla kök neden analizi yapıyor, Staging → Pre-Prod → Prod ortamlarında regresyon ve sanity stratejisini yönetiyorum.
 - 🌱 Playwright ile sıfırdan bir web otomasyon framework'ü kuruyor, AI destekli test süreçleri üzerine çalışıyorum.
-- 💼 Daha önce **GroupM (eski adıyla aMVG)** bünyesinde Digiturk, P&G (BanaBak), Borusan, Vodafone, Turkcell, Türk Telekom, İspark, Shell ve Opet gibi markaların web ve mobil ürünlerinde uçtan uca QA süreçlerini yönettim.
+- 💼 **GroupM (eski adıyla aMVG)** bünyesinde Digiturk, P&G (BanaBak), Borusan, Vodafone, Turkcell, Türk Telekom, İspark, Shell ve Opet gibi markaların web ve mobil ürünlerinde uçtan uca QA süreçlerini yönettim.
 
 **[EN]**
 
 Software QA Engineer with 4+ years of experience architecting end-to-end hybrid automation frameworks with Java, Selenium, Cucumber and RestAssured.
 
-- 🔭 Currently at **FMSS Bilişim**, testing a complex EdTech platform with Role-Based Access Control (RBAC) across Web, Mobile (iOS, Android, Huawei) and API. I trace root causes through Kubernetes pod logs and run the regression and sanity strategy across Staging → Pre-Prod → Prod.
+- 🔭 Testing a complex EdTech platform with Role-Based Access Control (RBAC) across Web, Mobile (iOS, Android, Huawei) and API. I trace root causes through Kubernetes pod logs and run the regression and sanity strategy across Staging → Pre-Prod → Prod.
 - 🌱 Building a web automation framework from scratch with Playwright and working on AI-assisted testing.
-- 💼 Previously at **GroupM (formerly aMVG)**, where I ran end-to-end QA for the web and mobile products of Digiturk, P&G (BanaBak), Borusan, Vodafone, Turkcell, Türk Telekom, İspark, Shell and Opet.
+- 💼 At **GroupM (formerly aMVG)**, I ran end-to-end QA for the web and mobile products of Digiturk, P&G (BanaBak), Borusan, Vodafone, Turkcell, Türk Telekom, İspark, Shell and Opet.
 
 ## Technical Skills 🧰
 
