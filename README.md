@@ -31,7 +31,7 @@ Java, Selenium, Cucumber ve RestAssured ile uçtan uca hibrit otomasyon framewor
 
 - 🔭 Rol tabanlı erişim kontrolüne (RBAC) sahip kapsamlı bir EdTech platformunun Web, Mobil (iOS, Android, Huawei) ve API testlerini yürütüyorum. Kubernetes pod loglarıyla kök neden analizi yapıyor, Staging → Pre-Prod → Prod ortamlarında regresyon ve sanity stratejisini yönetiyorum.
 - 🌱 Playwright ile sıfırdan bir web otomasyon framework'ü kuruyor, AI destekli test süreçleri üzerine çalışıyorum.
-- 💼 **GroupM (eski adıyla aMVG)** bünyesinde Digiturk, P&G (BanaBak), Borusan, Vodafone, Turkcell, Türk Telekom, İspark, Shell ve Opet gibi markaların web ve mobil ürünlerinde uçtan uca QA süreçlerini yönettim.
+- 💼 **GroupM (aMVG)** bünyesinde Digiturk, P&G (BanaBak), Borusan, Vodafone, Turkcell, Türk Telekom, İspark, Shell ve Opet gibi markaların web ve mobil ürünlerinde uçtan uca QA süreçlerini yönettim.
 
 **[EN]**
 
@@ -39,7 +39,7 @@ Software QA Engineer with 4+ years of experience architecting end-to-end hybrid 
 
 - 🔭 Testing a complex EdTech platform with Role-Based Access Control (RBAC) across Web, Mobile (iOS, Android, Huawei) and API. I trace root causes through Kubernetes pod logs and run the regression and sanity strategy across Staging → Pre-Prod → Prod.
 - 🌱 Building a web automation framework from scratch with Playwright and working on AI-assisted testing.
-- 💼 At **GroupM (formerly aMVG)**, I ran end-to-end QA for the web and mobile products of Digiturk, P&G (BanaBak), Borusan, Vodafone, Turkcell, Türk Telekom, İspark, Shell and Opet.
+- 💼 At **GroupM (aMVG)**, I ran end-to-end QA for the web and mobile products of Digiturk, P&G (BanaBak), Borusan, Vodafone, Turkcell, Türk Telekom, İspark, Shell and Opet.
 
 ## Technical Skills 🧰
 
