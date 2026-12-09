@@ -1,8 +1,8 @@
 # Hi 👋, I'm Kazim Nihat Tekiner
 
-## Software Quality Assurance Engineer
+## Software QA & Test Automation Engineer
 
-Web · Mobile (iOS, Android, Huawei) · API Test Automation — Istanbul, Türkiye
+Web · Mobile (iOS, Android, Huawei) · API Testing & Automation — Istanbul, Türkiye
 
 ### 📧 How to reach me: [nihattekiner@gmail.com](mailto:nihattekiner@gmail.com)
 
@@ -25,33 +25,35 @@ Web · Mobile (iOS, Android, Huawei) · API Test Automation — Istanbul, Türki
 
 ## About Me 🚀
 
-**[TR]**
-
-Java, Selenium, Cucumber ve RestAssured ile uçtan uca hibrit otomasyon framework'leri kuran, 4+ yıllık deneyime sahip bir Yazılım QA Mühendisiyim.
-
-- 🔭 Rol tabanlı erişim kontrolüne (RBAC) sahip kapsamlı bir EdTech platformunun Web, Mobil (iOS, Android, Huawei) ve API testlerini yürütüyorum. Kubernetes pod loglarıyla kök neden analizi yapıyor, Staging → Pre-Prod → Prod ortamlarında regresyon ve sanity stratejisini yönetiyorum.
-- 🌱 Playwright ile sıfırdan bir web otomasyon framework'ü kuruyor, AI destekli test süreçleri üzerine çalışıyorum.
-- 💼 **GroupM (aMVG)** bünyesinde Digiturk, P&G (BanaBak), Borusan, Vodafone, Turkcell, Türk Telekom, İspark, Shell ve Opet gibi markaların web ve mobil ürünlerinde uçtan uca QA süreçlerini yönettim.
-
 **[EN]**
 
-Software QA Engineer with 4+ years of experience architecting end-to-end hybrid automation frameworks with Java, Selenium, Cucumber and RestAssured.
+Software QA & Test Automation Engineer with 4+ years of web, mobile and API testing for 9+ enterprise brands.
 
-- 🔭 Testing a complex EdTech platform with Role-Based Access Control (RBAC) across Web, Mobile (iOS, Android, Huawei) and API. I trace root causes through Kubernetes pod logs and run the regression and sanity strategy across Staging → Pre-Prod → Prod.
-- 🌱 Building a web automation framework from scratch with Playwright and working on AI-assisted testing.
-- 💼 At **GroupM (aMVG)**, I ran end-to-end QA for the web and mobile products of Digiturk, P&G (BanaBak), Borusan, Vodafone, Turkcell, Türk Telekom, İspark, Shell and Opet.
+- 🧪 At **FMSS Bilişim**, owned release testing of an RBAC-heavy EdTech platform across Web, iOS, Android, Huawei and API, tracing root causes through Kubernetes pod logs across Staging → Pre-Prod → Prod.
+- 💼 At **GroupM (aMVG)**, built a hybrid BDD automation framework from scratch (Java, Selenium, Cucumber, RestAssured) and ran end-to-end QA for Digiturk, P&G (BanaBak), Borusan, Vodafone, Turkcell, Türk Telekom, İspark, Shell and Opet.
+- 🌱 Currently focused on **Playwright (TypeScript)** and **AI-assisted testing**: turning user stories into test cases with LLMs.
+- 📫 Open to QA Automation / SDET roles — Istanbul or remote.
+
+**[TR]**
+
+Web, mobil ve API testlerinde 4+ yıl deneyime sahip Yazılım Test & Otomasyon Mühendisiyim.
+
+- 🧪 **FMSS Bilişim**'de RBAC yapısına sahip bir EdTech platformunun Web, iOS, Android, Huawei ve API release testlerini yürüttüm; Staging → Pre-Prod → Prod ortamlarında Kubernetes pod loglarıyla kök neden analizi yaptım.
+- 💼 **GroupM (aMVG)**'de Java, Selenium, Cucumber ve RestAssured ile sıfırdan hibrit BDD otomasyon framework'ü kurdum; Digiturk, P&G (BanaBak), Borusan, Vodafone, Turkcell, Türk Telekom, İspark, Shell ve Opet projelerinde uçtan uca QA süreçlerini yönettim.
+- 🌱 Şu an **Playwright (TypeScript)** ve **AI destekli test** üzerine yoğunlaşıyorum.
+- 📫 İstanbul veya remote QA Automation / SDET pozisyonlarına açığım.
 
 ## Technical Skills 🧰
 
 | | |
 |---|---|
 | **Languages** | Java, JavaScript, SQL |
-| **Test Frameworks** | Selenium WebDriver, Cucumber (BDD), Playwright, Cypress, Appium, TestNG, JUnit |
-| **API & Debugging** | RestAssured, Postman, Swagger, JMeter, Chrome DevTools, Chucker / Flex |
+| **Test Frameworks** | Selenium WebDriver, Playwright, Cypress, Cucumber (BDD), TestNG, JUnit, Appium, RestAssured |
+| **API, Performance & Debugging** | Postman, Swagger, JMeter, Chrome DevTools, Chucker / Flex |
 | **DevOps & Infrastructure** | Azure DevOps, Jenkins, Kubernetes (pod logs), Git, GitHub, Bitbucket |
 | **Test Management** | Jira, Xray, Confluence, Figma |
-| **Platforms** | Microsoft SQL Server, Android, iOS, Huawei (non-GMS) |
-| **AI-Assisted Testing** | Claude, Cursor, Prompt Engineering, LLM-assisted test case generation |
+| **Databases & Platforms** | Microsoft SQL Server, Android, iOS, Huawei (non-GMS) |
+| **AI-Assisted Testing** | Claude, Cursor, GitHub Copilot, Prompt Engineering, LLM-assisted test case generation |
 
 ## Technology Stack 🛠️
 
