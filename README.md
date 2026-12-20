@@ -48,5 +48,3 @@ Web, mobil ve API testlerinde 4+ yıl deneyimli Yazılım Test & Otomasyon Mühe
 </p>
 
 **Also:** Cypress · Appium · TestNG · JUnit · Postman · Swagger · JMeter · Jenkins · Kubernetes (pod logs) · MS SQL Server · Claude · Cursor · GitHub Copilot
-
-Bunun hem türkçesi hem ingilizcesi lazım değil mi ?
