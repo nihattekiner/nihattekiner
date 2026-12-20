@@ -30,9 +30,6 @@
 - 💼 **GroupM (aMVG):** built a hybrid BDD automation framework from scratch (Java, Selenium, Cucumber, RestAssured) and integrated it into Azure DevOps CI/CD.
 - 🌱 **Now:** Playwright + TypeScript and AI-assisted testing — and testing the AI itself (schema checks, critic passes).
 
-🇹🇷 
-Web, mobil ve API testlerinde 4+ yıl deneyimli Yazılım Test & Otomasyon Mühendisiyim.
-
 ## Tech Stack 🛠️
 
 <p align="left">
