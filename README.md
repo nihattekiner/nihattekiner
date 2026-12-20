@@ -1,6 +1,6 @@
 # Hi 👋, I'm Kazim Nihat Tekiner
 
-### Software QA & Test Automation Engineer (SDET) · Istanbul · Open to work (Istanbul / remote)
+### Software QA & Test Automation Engineer (SDET) 
 
 **Start here →** [playwright-e2e-framework](https://github.com/nihattekiner/playwright-e2e-framework) · [Live report](https://nihattekiner.github.io/playwright-e2e-framework/) · [All projects](https://kazimnihattekiner.com/projects/index.html)
 
@@ -31,7 +31,7 @@
 - 🌱 **Now:** Playwright + TypeScript and AI-assisted testing — and testing the AI itself (schema checks, critic passes).
 
 🇹🇷 
-Web, mobil ve API testlerinde 4+ yıl deneyimli Yazılım Test & Otomasyon Mühendisiyim. İstanbul veya remote QA Automation / SDET pozisyonlarına açığım.
+Web, mobil ve API testlerinde 4+ yıl deneyimli Yazılım Test & Otomasyon Mühendisiyim.
 
 ## Tech Stack 🛠️
 
